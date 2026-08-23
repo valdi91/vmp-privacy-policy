@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VMP — Politique de confidentialité / Privacy Policy</title>
+<style>
+  :root {
+    --bg: #0f0f10;
+    --panel: #1c1c1e;
+    --text: #f2f2f2;
+    --muted: #a3a3a8;
+    --accent: #ff8a2b;
+    --border: #2c2c2f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  header {
+    padding: 2.5rem 1.5rem 1.5rem;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+  }
+  header .wordmark {
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+  }
+  header .subtitle {
+    color: var(--muted);
+    margin-top: 0.25rem;
+    font-size: 0.95rem;
+  }
+  .lang-toggle {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+  }
+  .lang-toggle button {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 0.4rem 1rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    cursor: pointer;
+  }
+  .lang-toggle button.active {
+    background: var(--accent);
+    color: #1a1000;
+    border-color: var(--accent);
+    font-weight: 600;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+  }
+  h2 {
+    color: var(--accent);
+    font-size: 1.1rem;
+    margin-top: 2.25rem;
+    margin-bottom: 0.5rem;
+  }
+  p, li { color: var(--text); font-size: 0.98rem; }
+  ul { padding-left: 1.25rem; }
+  .updated {
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-top: 0.5rem;
+  }
+  a { color: var(--accent); }
+  [data-lang="en"] { display: none; }
+  body.lang-en [data-lang="fr"] { display: none; }
+  body.lang-en [data-lang="en"] { display: block; }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.8rem;
+    padding: 2rem 1.5rem 3rem;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wordmark">VMP</div>
+  <div class="subtitle">Valdi Mix Playa — Politique de confidentialité / Privacy Policy</div>
+  <div class="lang-toggle">
+    <button id="btn-fr" class="active" onclick="setLang('fr')">Français</button>
+    <button id="btn-en" onclick="setLang('en')">English</button>
+  </div>
+</header>
+
+<main>
+
+<div data-lang="fr">
+  <p class="updated">Dernière mise à jour : 23 août 2026</p>
+
+  <p>VMP (Valdi Mix Playa) est une application de lecture audio développée par
+  Valdi Expertise (Valerio Dizano). Cette page explique quelles données
+  l'application traite et comment.</p>
+
+  <h2>Traitement 100% local</h2>
+  <p>VMP fonctionne entièrement sur votre appareil. Votre bibliothèque
+  musicale (titres, artistes, albums, pochettes), vos playlists, vos
+  favoris, votre historique d'écoute et vos réglages (égaliseur, thème,
+  etc.) sont lus depuis le stockage de votre téléphone et enregistrés
+  uniquement dans une base de données locale sur l'appareil. Aucune de ces
+  données n'est transmise à un serveur, à Valdi Expertise ou à un tiers.</p>
+
+  <h2>Fonctionnalité en ligne optionnelle : recherche de pochette</h2>
+  <p>VMP propose, désactivée par défaut, une recherche de pochette d'album
+  en ligne lorsque celle-ci est absente du fichier ou du téléphone. Si vous
+  activez cette option dans Paramètres, le titre et l'artiste du morceau
+  concerné sont envoyés au service public <em>iTunes Search API</em>
+  d'Apple pour trouver une image correspondante. Aucune autre information
+  n'est envoyée. Cette fonctionnalité reste inactive tant que vous ne
+  l'activez pas explicitement.</p>
+
+  <h2>Autorisations utilisées</h2>
+  <ul>
+    <li><strong>Musique et audio (bibliothèque média)</strong> — pour scanner et lire vos fichiers audio locaux.</li>
+    <li><strong>Notifications</strong> — pour afficher les contrôles de lecture dans la barre de notification.</li>
+    <li><strong>Service au premier plan / réveil</strong> — pour continuer la lecture audio en arrière-plan sans interruption.</li>
+    <li><strong>Internet</strong> — utilisée uniquement par la fonctionnalité optionnelle de recherche de pochette décrite ci-dessus.</li>
+  </ul>
+
+  <h2>Ce que VMP ne fait pas</h2>
+  <ul>
+    <li>Pas de compte utilisateur, pas de connexion requise.</li>
+    <li>Pas de publicité.</li>
+    <li>Pas d'achat intégré.</li>
+    <li>Pas de suivi analytique ni de SDK publicitaire tiers.</li>
+    <li>Aucun partage de vos données personnelles avec des tiers, en dehors de la requête de recherche de pochette explicitement décrite ci-dessus.</li>
+  </ul>
+
+  <h2>Suppression des données</h2>
+  <p>Toutes les données de l'application étant stockées localement,
+  désinstaller VMP ou effacer les données de l'application (via les
+  paramètres Android) supprime définitivement l'ensemble des informations
+  associées (bibliothèque indexée, playlists, favoris, réglages).</p>
+
+  <h2>Contact</h2>
+  <p>Pour toute question concernant cette politique de confidentialité :
+  <a href="mailto:valeriodizano@gmail.com">valeriodizano@gmail.com</a></p>
+</div>
+
+<div data-lang="en">
+  <p class="updated">Last updated: August 23, 2026</p>
+
+  <p>VMP (Valdi Mix Playa) is an audio player app developed by Valdi
+  Expertise (Valerio Dizano). This page explains what data the app
+  processes and how.</p>
+
+  <h2>100% local processing</h2>
+  <p>VMP runs entirely on your device. Your music library (tracks,
+  artists, albums, artwork), playlists, favorites, listening history and
+  settings (equalizer, theme, etc.) are read from your phone's storage and
+  saved only to a local, on-device database. None of this data is sent to
+  a server, to Valdi Expertise, or to any third party.</p>
+
+  <h2>Optional online feature: album artwork lookup</h2>
+  <p>VMP offers an optional, off-by-default online album artwork lookup
+  for tracks missing artwork on your device. If you enable this option in
+  Settings, the track's title and artist are sent to Apple's public
+  <em>iTunes Search API</em> to find a matching image. No other
+  information is sent. This feature stays inactive unless you explicitly
+  turn it on.</p>
+
+  <h2>Permissions used</h2>
+  <ul>
+    <li><strong>Music and audio (media library)</strong> — to scan and play your local audio files.</li>
+    <li><strong>Notifications</strong> — to show playback controls in the notification shade.</li>
+    <li><strong>Foreground service / wake lock</strong> — to keep audio playing in the background without interruption.</li>
+    <li><strong>Internet</strong> — used only by the optional artwork lookup feature described above.</li>
+  </ul>
+
+  <h2>What VMP does not do</h2>
+  <ul>
+    <li>No user account, no login required.</li>
+    <li>No advertising.</li>
+    <li>No in-app purchases.</li>
+    <li>No analytics tracking or third-party advertising SDK.</li>
+    <li>No sharing of your personal data with third parties, other than the explicitly described artwork-lookup request.</li>
+  </ul>
+
+  <h2>Data deletion</h2>
+  <p>Since all app data is stored locally, uninstalling VMP or clearing
+  the app's data (via Android settings) permanently deletes all
+  associated information (indexed library, playlists, favorites,
+  settings).</p>
+
+  <h2>Contact</h2>
+  <p>For any question about this privacy policy:
+  <a href="mailto:valeriodizano@gmail.com">valeriodizano@gmail.com</a></p>
+</div>
+
+</main>
+
+<footer>VMP — Valdi Expertise</footer>
+
+<script>
+  function setLang(lang) {
+    document.body.classList.toggle('lang-en', lang === 'en');
+    document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    try { localStorage.setItem('vmp-privacy-lang', lang); } catch (e) {}
+  }
+  (function () {
+    try {
+      var saved = localStorage.getItem('vmp-privacy-lang');
+      if (saved) { setLang(saved); return; }
+    } catch (e) {}
+    var nav = (navigator.language || '').toLowerCase();
+    if (nav.indexOf('fr') !== 0) { setLang('en'); }
+  })();
+</script>
+
+</body>
+</html>
